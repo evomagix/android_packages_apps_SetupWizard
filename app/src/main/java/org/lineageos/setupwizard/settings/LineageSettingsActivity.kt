@@ -73,10 +73,9 @@ class LineageSettingsActivity : BaseSetupWizardActivity() {
 
     private fun updateMetricsOption() {
         val myPageBundle = SetupWizardApp.settingsBundle
-        // LineageOS usage stats are off and hidden
-        val metricsChecked = false
-        metricsItem.isChecked = false
-        metricsItem.isVisible = false
+        val metricsChecked =
+            myPageBundle.containsKey(KEY_SEND_METRICS) && myPageBundle.getBoolean(KEY_SEND_METRICS)
+        metricsItem.isChecked = metricsChecked
         myPageBundle.putBoolean(KEY_SEND_METRICS, metricsChecked)
     }
 
