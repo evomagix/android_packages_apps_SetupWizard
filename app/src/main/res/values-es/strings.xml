@@ -6,6 +6,7 @@
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
     <string name="app_name">Asistente de configuración</string>
+    <string name="custom_services_description">Algunas opciones adicionales para configurar tu dispositivo CustomOS. Podrás cambiarlas más tarde en Ajustes.</string>
     <string name="cancel">Cancelar</string>
     <string name="next">Siguiente</string>
     <string name="finish">Finalizar</string>
@@ -51,12 +52,12 @@
     <string name="location_agps_access_title">Ubicación mejorada</string>
     <string name="location_access_summary"><b>Permitir que las aplicaciones que te hayan pedido permiso</b> utilicen tu información de ubicación. Esto puede incluir tu ubicación actual y ubicaciones anteriores.</string>
     <string name="location_agps_access_summary">Cuando la ubicación está activada en <b>Descargar datos de asistencia por satélite de Internet</b>, puede mejorar en gran medida el rendimiento de arranque del GPS.</string>
-    <string name="update_recovery_title">Actualizar el modo de recuperación de Lineage</string>
-    <string name="update_recovery_description">Actualiza el modo de recuperación de Lineage en el primer arranque posterior a cada actualización.</string>
+    <string name="update_recovery_title">Actualizar el modo de recuperación</string>
+    <string name="update_recovery_description">Actualiza el modo de recuperación en el primer arranque posterior a cada actualización.</string>
     <string name="update_recovery_warning">El modo de recuperación se actualizará tan pronto como finalice la configuración. Si deseas mantenerlo intacto, desactiva esta función.</string>
-    <string name="update_recovery_setting">Actualizar el modo de recuperación de Lineage junto con el sistema operativo</string>
+    <string name="update_recovery_setting">Actualizar el modo de recuperación junto con el sistema operativo</string>
     <string name="update_recovery_full_description"><xliff:g id="recovery_update_description">%1$s</xliff:g>\n<xliff:g id="recovery_update_warning">%2$s</xliff:g></string>
-    <string name="setup_services">Características de LineageOS</string>
+    <string name="setup_services">Características de CustomOS</string>
     <string name="services_pp_explanation">Estos servicios sirven para extender las capacidades de tu dispositivo. Los datos se utilizarán de acuerdo a la política de privacidad de <xliff:g id="name" example="LineageOS">%1$s</xliff:g>.</string>
     <string name="services_find_privacy_policy">Puedes leer la política de privacidad en otro dispositivo visitando:</string>
     <string name="services_help_improve_cm">Ayuda a mejorar <xliff:g id="name" example="LineageOS">%s</xliff:g></string>
@@ -69,6 +70,7 @@
     <string name="gesture_navigation">Navegación por gestos</string>
     <string name="navbar_navigation">Navegación con tres botones</string>
     <string name="gesture_navigation_short">Gestos</string>
+    <string name="navbar_navigation_short">3 botones</string>
     <string name="hide_gesture_hint">Ocultar la ayuda de navegación por gestos.</string>
     <string name="setup_theme">Tema</string>
     <string name="theme_summary">El tema oscuro utiliza un fondo negro para que la batería dure más en algunas pantallas</string>

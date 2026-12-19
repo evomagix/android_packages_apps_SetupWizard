@@ -11,7 +11,7 @@
     <color name="button_bar_text_disabled">#321e1e1e</color>
 
 
-    <!-- DriftVaneOS: setup is blue, whatever the system palette is at first boot -->
+    <!-- CustomOS: Expressive sapphire accent at first boot -->
     <color name="dv_primary">#2F6BFF</color>
     <color name="dv_on_primary">#FFFFFF</color>
     <color name="dv_primary_container">#DCE4FF</color>
